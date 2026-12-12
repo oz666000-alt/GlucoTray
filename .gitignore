@@ -1,0 +1,9 @@
+/build/
+*.exe
+*.log
+*.bin
+*.json
+*.zip
+*.pdb
+.env*
+.vs/

@@ -1,0 +1,44 @@
+GLUCOTRAY PROPRIETARY NOTICE
+
+Copyright © 2026 Камелина Ольга Сергеевна. All rights reserved.
+
+The GlucoTray source code, executable software, user interface, documentation,
+visual materials and distribution package are original works of the rights
+holder. No license, assignment or transfer of intellectual property rights is
+granted except under a separate written agreement signed by the rights holder.
+
+Copying, modification, redistribution, reverse engineering or commercial use
+is prohibited without prior written permission, except where mandatory law
+provides otherwise.
+
+This beta software is an independent experimental prototype. It is not a
+medical device and does not replace the sensor, the official application,
+medical advice or a treatment plan. Critical values must be verified in the
+official application.
+
+Libre, LibreLinkUp, FreeStyle Libre and Abbott are trademarks of their
+respective owners. GlucoTray is not affiliated with, endorsed by or sponsored
+by Abbott.
+
+РУССКИЙ ТЕКСТ
+
+© 2026 Камелина Ольга Сергеевна. Все права защищены.
+
+Исходный код, исполняемая программа, пользовательский интерфейс, документация,
+графические материалы и дистрибутив GlucoTray являются авторскими материалами
+правообладателя. Никакая лицензия, уступка или передача исключительных прав не
+предоставляется без отдельного письменного соглашения, подписанного
+правообладателем.
+
+Копирование, изменение, распространение, обратная разработка и коммерческое
+использование запрещены без предварительного письменного разрешения, кроме
+случаев, прямо предусмотренных применимым законодательством.
+
+Эта бета-версия является независимым экспериментальным прототипом. Она не
+является медицинским изделием и не заменяет датчик, официальное приложение,
+медицинскую консультацию или план лечения. Критические значения необходимо
+проверять в официальном приложении.
+
+Libre, LibreLinkUp, FreeStyle Libre и Abbott являются товарными знаками
+соответствующих правообладателей. GlucoTray не аффилирован с Abbott, не одобрен
+и не спонсируется компанией Abbott.

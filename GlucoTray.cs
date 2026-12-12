@@ -1,6 +1,6 @@
 ﻿// GlucoTray
-// Copyright (c) 2026 Камелина Ольга Сергеевна. All rights reserved.
-// No license is granted except under a written agreement signed by the rights holder.
+// Copyright (c) 2026 Камелина Ольга Сергеевна.
+// SPDX-License-Identifier: MIT
 
 using System;
 using System.Collections;
@@ -21,7 +21,7 @@ using System.Web.Script.Serialization;
 [assembly: System.Reflection.AssemblyDescription("Windows glucose indicator prototype")]
 [assembly: System.Reflection.AssemblyCompany("Камелина Ольга Сергеевна")]
 [assembly: System.Reflection.AssemblyProduct("GlucoTray")]
-[assembly: System.Reflection.AssemblyCopyright("Copyright © 2026 Камелина Ольга Сергеевна. All rights reserved.")]
+[assembly: System.Reflection.AssemblyCopyright("Copyright © 2026 Камелина Ольга Сергеевна.")]
 [assembly: System.Reflection.AssemblyVersion("0.3.3.0")]
 [assembly: System.Reflection.AssemblyFileVersion("0.3.3.0")]
 
@@ -278,6 +278,12 @@ namespace GlucoTray
                     using (Bitmap bitmap = new Bitmap(form.ClientSize.Width, form.ClientSize.Height))
                     {
                         form.DrawToBitmap(bitmap, new Rectangle(Point.Empty, bitmap.Size));
+                        using (Graphics surface = Graphics.FromImage(bitmap))
+                        {
+                            surface.CompositingMode = CompositingMode.SourceCopy;
+                            surface.SetClip(form.Region, CombineMode.Exclude);
+                            surface.FillRectangle(Brushes.Transparent, 0, 0, bitmap.Width, bitmap.Height);
+                        }
                         bitmap.Save(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "GlucoTray-preview.png"), System.Drawing.Imaging.ImageFormat.Png);
                     }
                     form.AllowClose = true;

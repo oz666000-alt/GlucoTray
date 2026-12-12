@@ -1,4 +1,4 @@
-GlucoTray 0.3.3 beta — проверка подключения
+﻿GlucoTray 0.3.3 beta — проверка подключения
 
 Эта сборка исправляет обработку сетевых ошибок при входе и окно подключения.
 При ошибке поиска адреса сервера программа повторит запрос один раз.
@@ -12,10 +12,10 @@ GlucoTray 0.3.3 beta — проверка подключения
    Удалять предыдущую версию не нужно. Настройки и сохранённый вход сохранятся.
 3. Если это первый вход, введите почту и пароль именно от LibreLinkUp.
    Пароль вводите только в приложении, не отправляйте его в чат.
-4. Если ошибка повторится, пришлите Ольге её текст или скриншот без личных данных.
+4. Если ошибка повторится, сообщите код ошибки через GitHub Issues без личных данных.
    Укажите, было ли обычное подключение или точка доступа телефона и включён ли VPN.
 
-Если Windows блокирует установщик, пришлите скриншот предупреждения.
+Если Windows блокирует установщик, запишите текст предупреждения.
 Цифровой подписи пока нет. Не отключайте защиту компьютера.
 
 После входа сравните показатель, время измерения и выбранного человека
@@ -31,7 +31,24 @@ GlucoTray 0.3.3 beta — проверка подключения
 Настройки и зашифрованный средствами Windows пароль остаются на компьютере
 даже после удаления приложения. Не пересылайте папку данных и журналы целиком.
 
-Эта копия предназначена для личного бесплатного тестирования в согласованной
-группе. Публикацию и коммерческое использование согласуйте с автором.
-© 2026 Камелина Ольга Сергеевна.
-Libre, LibreLinkUp и Abbott — товарные знаки их владельцев.
+https://github.com/oz666000-alt/GlucoTray/issues
+MIT License
+
+Copyright (c) 2026 Камелина Ольга Сергеевна
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
